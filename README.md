@@ -11,16 +11,16 @@
   </p>
 
   <p>
-    <a href="https://annoris.github.io/solterra/">
-      <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-annoris.github.io%2Fsolterra-E07A5F?style=for-the-badge&labelColor=0B1310" alt="Live Demo" />
+    <a href="https://annorisfdez.github.io/solterra/">
+      <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-annorisfdez.github.io%2Fsolterra-E07A5F?style=for-the-badge&labelColor=0B1310" alt="Live Demo" />
     </a>
-    <a href="https://github.com/annoris/solterra/stargazers">
+    <a href="https://github.com/annorisfdez/solterra/stargazers">
       <img src="https://img.shields.io/github/stars/annoris/solterra?style=for-the-badge&color=F2CC8F&labelColor=0B1310" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/annoris/solterra/network/members">
+    <a href="https://github.com/annorisfdez/solterra/network/members">
       <img src="https://img.shields.io/github/forks/annoris/solterra?style=for-the-badge&color=E07A5F&labelColor=0B1310" alt="GitHub Forks" />
     </a>
-    <a href="https://github.com/annoris/solterra/issues">
+    <a href="https://github.com/annorisfdez/solterra/issues">
       <img src="https://img.shields.io/github/issues/annoris/solterra?style=for-the-badge&color=F3EFE6&labelColor=0B1310" alt="GitHub Issues" />
     </a>
     <br />
@@ -197,7 +197,7 @@ All architectural photography and bespoke SVG brand assets are **openly browsabl
 
 ## 🔒 Unlock `annoris/solterra-pro` (Full Downloadable Source Code)
 
-This public repository (**[`annoris/solterra`](https://github.com/annoris/solterra)**) shares the **architecture, live GIF preview, GSAP engine teasers, and the public [`solterra/`](./solterra/) visual vault**.
+This public repository (**[`annoris/solterra`](https://github.com/annorisfdez/solterra)**) shares the **architecture, live GIF preview, GSAP engine teasers, and the public [`solterra/`](./solterra/) visual vault**.
 
 The **complete, production-ready, downloadable source code** (React 19 + Vite 6 + Tailwind CSS 4 + GSAP 3.13 `ScrollSmoother` / `ScrollTrigger` / `SplitText` components and build pipeline) lives in the private repository **`annoris/solterra-pro`**.
 
@@ -205,8 +205,8 @@ The **complete, production-ready, downloadable source code** (React 19 + Vite 6 
 
 We reward builders who add value to the community. **Star this repo and complete any one of these paths to receive an official GitHub collaborator invite to `annoris/solterra-pro`:**
 
-1. **🛠️ Submit a Valuable Pull Request** to [`annoris/solterra`](https://github.com/annoris/solterra) — GSAP/ScrollSmoother guides, architecture diagrams, performance tips, or translations.
-2. **🧠 Open a High-Signal Technical Issue** in [`annoris/solterra/issues`](https://github.com/annoris/solterra/issues) — deep UX/motion audit, accessibility improvements, or creative architecture proposals.
+1. **🛠️ Submit a Valuable Pull Request** to [`annoris/solterra`](https://github.com/annorisfdez/solterra) — GSAP/ScrollSmoother guides, architecture diagrams, performance tips, or translations.
+2. **🧠 Open a High-Signal Technical Issue** in [`annoris/solterra/issues`](https://github.com/annorisfdez/solterra/issues) — deep UX/motion audit, accessibility improvements, or creative architecture proposals.
 3. **🤝 Direct Collaboration / Sponsorship** — follow **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** with your GitHub handle.
 
 👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the step-by-step invite process.**
@@ -218,16 +218,16 @@ We reward builders who add value to the community. **Star this repo and complete
 Love GSAP 3.13, editorial architecture, and 60 FPS interactive hospitality UI? Share **SOLTERRA®**:
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20SOLTERRA%C2%AE%20%E2%80%94%20GSAP%203.13%20ScrollSmoother%20%2B%20SplitText%20Preloader%20%2B%20Dual-Layer%20Clip-Path%20Typography%20%2B%20Full-Bleed%20Pinned%20Gallery%20in%20React%2019%20%26%20Tailwind%204%20%F0%9F%8C%B5%E2%9C%A8&url=https%3A%2F%2Fgithub.com%2Fannoris%2Fsolterra&hashtags=GSAP,React19,TailwindCSS,WebDesign,CreativeCoding">
+  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20SOLTERRA%C2%AE%20%E2%80%94%20GSAP%203.13%20ScrollSmoother%20%2B%20SplitText%20Preloader%20%2B%20Dual-Layer%20Clip-Path%20Typography%20%2B%20Full-Bleed%20Pinned%20Gallery%20in%20React%2019%20%26%20Tailwind%204%20%F0%9F%8C%B5%E2%9C%A8&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsolterra&hashtags=GSAP,React19,TailwindCSS,WebDesign,CreativeCoding">
     <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0B1310?style=for-the-badge&logo=x&logoColor=F3EFE6" alt="Share on X" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fsolterra">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsolterra">
     <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0B1310?style=for-the-badge&logo=linkedin&logoColor=F2CC8F" alt="Share on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://github.com/annoris/solterra/stargazers">
-    <img src="https://img.shields.io/badge/Star%20Repo-annoris%2Fsolterra-E07A5F?style=for-the-badge&logo=github&logoColor=0B1310" alt="Star annoris/solterra" />
+  <a href="https://github.com/annorisfdez/solterra/stargazers">
+    <img src="https://img.shields.io/badge/Star%20Repo-annorisfdez%2Fsolterra-E07A5F?style=for-the-badge&logo=github&logoColor=0B1310" alt="Star annoris/solterra" />
   </a>
 </div>
 
@@ -246,22 +246,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| **`solterra`** *(You are here)* | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| **`solterra`** *(You are here)* | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
