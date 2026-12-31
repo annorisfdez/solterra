@@ -4,235 +4,153 @@
   <h1>SOLTERRA® — Architectural Desert Sanctuaries</h1>
 
   <p>
-    <strong>GSAP 3.13 ScrollSmoother + SplitText Mask Preloader + Dual-Layer Clip-Path Typography + Full-Bleed Pinned 3-Suite Gallery in React 19, Vite 6 &amp; Tailwind CSS 4 — Built for 60 FPS Awwwards-Level Hospitality.</strong>
-  </p>
-  <p>
-    <sub><em>Closer to Earth—Closer to Stillness · Santuarios Arquitectónicos en el Desierto · Paleta Midnight Botanical Pine</em></sub>
+    <strong>An editorial desert hospitality web experience built with React 19, Vite 6, Tailwind CSS 4, and GSAP 3.13 featuring a SplitText mask preloader, dual-layer clip-path typography, and a full-bleed pinned 3-suite gallery at 60 FPS.</strong>
   </p>
 
   <p>
     <a href="https://annorisfdez.github.io/solterra/">
-      <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-annorisfdez.github.io%2Fsolterra-E07A5F?style=for-the-badge&labelColor=0B1310" alt="Live Demo" />
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Fsolterra-E07A5F?style=for-the-badge&labelColor=0B1310" alt="Live Demo" />
     </a>
-    <a href="https://github.com/annorisfdez/solterra/stargazers">
-      <img src="https://img.shields.io/github/stars/annoris/solterra?style=for-the-badge&color=F2CC8F&labelColor=0B1310" alt="GitHub Stars" />
+    &nbsp;
+    <a href="https://github.com/annorisfdez/solterra">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Fsolterra-F2CC8F?style=for-the-badge&labelColor=0B1310" alt="GitHub Repository" />
     </a>
-    <a href="https://github.com/annorisfdez/solterra/network/members">
-      <img src="https://img.shields.io/github/forks/annoris/solterra?style=for-the-badge&color=E07A5F&labelColor=0B1310" alt="GitHub Forks" />
-    </a>
-    <a href="https://github.com/annorisfdez/solterra/issues">
-      <img src="https://img.shields.io/github/issues/annoris/solterra?style=for-the-badge&color=F3EFE6&labelColor=0B1310" alt="GitHub Issues" />
-    </a>
-    <br />
-    <img src="https://img.shields.io/badge/React-19-0B1310?style=for-the-badge&logo=react&logoColor=F3EFE6" alt="React 19" />
-    <img src="https://img.shields.io/badge/Vite-6-0B1310?style=for-the-badge&logo=vite&logoColor=F2CC8F" alt="Vite 6" />
-    <img src="https://img.shields.io/badge/Tailwind-4-0B1310?style=for-the-badge&logo=tailwindcss&logoColor=9EB3A7" alt="Tailwind 4" />
-    <img src="https://img.shields.io/badge/GSAP-3.13-E07A5F?style=for-the-badge&logo=greensock&logoColor=0B1310" alt="GSAP 3.13" />
-    <img src="https://img.shields.io/badge/Performance-60%20FPS-F2CC8F?style=for-the-badge&labelColor=0B1310" alt="60 FPS" />
   </p>
 
   <p>
-    <a href="#-whats-inside-the-engine-curiosity-teasers">Engine Teasers</a> ·
-    <a href="#-performance--architecture-scorecard">Scorecard</a> ·
-    <a href="#-explore-the-public-solterra-visual-vault">Visual Vault (<code>solterra/</code>)</a> ·
-    <a href="./ARCHITECTURE.md">Architecture Deep-Dive</a> ·
-    <a href="#-unlock-annorissolterra-pro-full-downloadable-source-code">Unlock <code>solterra-pro</code></a>
+    <img src="https://img.shields.io/badge/React-19-0B1310?style=for-the-badge&logo=react&logoColor=F3EFE6" alt="React 19" />
+    <img src="https://img.shields.io/badge/Vite-6-0B1310?style=for-the-badge&logo=vite&logoColor=F2CC8F" alt="Vite 6" />
+    <img src="https://img.shields.io/badge/Tailwind%20CSS-4-0B1310?style=for-the-badge&logo=tailwindcss&logoColor=9EB3A7" alt="Tailwind CSS 4" />
+    <img src="https://img.shields.io/badge/GSAP-3.13%20ScrollSmoother-E07A5F?style=for-the-badge&logo=greensock&logoColor=0B1310" alt="GSAP 3.13" />
+    <img src="https://img.shields.io/badge/Performance-60%20FPS-F2CC8F?style=for-the-badge&labelColor=0B1310" alt="60 FPS" />
   </p>
 </div>
 
 ---
 
 <div align="center">
-  <img src="./solterra/solterra-preview.gif" alt="SOLTERRA® Live Showcase" width="100%" />
+  <a href="https://annorisfdez.github.io/solterra/">
+    <img src="./solterra/solterra-preview.gif" alt="SOLTERRA® smooth scroll and gallery walkthrough preview" width="100%" />
+  </a>
   <br />
-  <h3>⭐ Star this repo if you love GSAP 3.13, ScrollSmoother &amp; Awwwards-Level Editorial UI!</h3>
-  <sub><em>Si te inspira el diseño editorial arquitectónico, GSAP 3.13 y React 19, deja tu ⭐ arriba — impulsa el proyecto y ayuda a que más devs y diseñadores lo descubran.</em></sub>
+  <sub><em>Live preview recorded at 60 FPS — <a href="https://annorisfdez.github.io/solterra/">open the interactive demo</a>.</em></sub>
 </div>
 
 ---
 
-## 🔥 What's Inside the Engine (Curiosity Teasers)
+## What It Does
 
-Click any module below to peek under the hood of **SOLTERRA®**'s motion &amp; design engine — real production patterns distilled without spoiling the full codebase:
-
-<details>
-<summary><strong>🎬 1. GSAP 3.13 <code>ScrollSmoother</code> + <code>SplitText</code> Character Mask Preloader</strong></summary>
-
-<br />
-
-The opening sequence splits `SOLTERRA` into masked character slices and runs a 3-step organic progress bar before scaling a viewport mask to `6x` to unveil the desert hero with ambient smoke blending:
-
-```js
-const splits = SplitText.create(".preloader-logo h1", {
-  type: "chars",
-  mask: "chars",
-  charsClass: "char",
-});
-
-tl.to(splits.chars, { x: "0%", stagger: 0.05, duration: 1, ease: "power4.inOut" })
-  .to(".preloader-mask", { scale: 6, duration: 4, ease: "power3.out" }, "<");
-```
-
-Zero layout thrash, GPU-composited transforms, and instant handoff into `ScrollSmoother`.
-
-</details>
-
-<details>
-<summary><strong>✒️ 2. Dual-Layer <code>clip-path</code> Scroll-Scrubbed Typography Reveal</strong></summary>
-
-<br />
-
-In `Welcome` and `Choose`, every line is rendered in two stacked layers: a quiet **Pine Mist (`#2D4239`)** base and an illuminated **Warm Limestone (`#F3EFE6`)** overlay revealed via scrubbed `clip-path: inset(...)`:
-
-```js
-lines.forEach((line) => {
-  tl.to(line, {
-    clipPath: "inset(0% 0% 0% 0%)",
-    ease: "none",
-    stagger: 0.2,
-    duration: 1,
-  });
-});
-```
-
-Scrolling literally paints light across each sentence with tactile, sub-pixel precision.
-
-</details>
-
-<details>
-<summary><strong>🏛️ 3. Full-Bleed Pinned 3-Suite Gallery Scrubbing (<code>Deep Moss → Midnight Pine</code>)</strong></summary>
-
-<br />
-
-The pinned `Gallery` section orchestrates a 3-act architectural reveal (**Terra Suite® → Horizon Villa® → Mirage Pavilion®**) while morphing the entire canvas from `#1C2E26` to `#0B1310` and advancing a **Sunset Terracotta (`#E07A5F`)** progress bar (`33% → 67% → 100%`):
-
-```js
-tl4
-  .to(".gallery-page4", { backgroundColor: "#0B1310" }, "start")
-  .to(".gallery-background", { width: "calc(100vw - 1rem)", height: "calc(100vh - 1rem)", borderRadius: "3.5rem" }, "a")
-  .to("#gallery-second", { transform: "translate(-50%, -56%)" }, "b")
-  .to("#gallery-third", { transform: "translate(-50%, -56%)" }, "c");
-```
-
-</details>
-
-<details>
-<summary><strong>🌿 4. Midnight Botanical Pine Design System (8 Curated Tokens)</strong></summary>
-
-<br />
-
-Every surface, border, and hover state follows a strict 8-color architectural hierarchy inspired by desert twilight and botanical pine:
-
-- **Midnight Pine** `#0B1310` · **Smoked Sage** `#14211C` · **Deep Moss** `#1C2E26`
-- **Warm Limestone** `#F3EFE6` · **Sage Sand** `#9EB3A7` · **Pine Mist** `#2D4239`
-- **Sunset Terracotta** `#E07A5F` · **Desert Amber** `#F2CC8F`
-
-</details>
+**SOLTERRA®** is a luxury desert hospitality web experience built with **React 19**, **Vite 6**, **Tailwind CSS 4**, and **GSAP 3.13**. It opens with a masked `SplitText` preloader that zooms smoothly into an atmospheric desert hero, pairs scroll-scrubbed dual-layer `clip-path` typography with editorial courtyard photography, and pins a full-bleed 3-suite architectural gallery (**Terra Suite®**, **Horizon Villa®**, and **Mirage Pavilion®**) while morphing the canvas palette from Deep Moss (`#1C2E26`) into Midnight Pine (`#0B1310`).
 
 ---
 
-## 📊 Performance &amp; Architecture Scorecard
+## What Problem It Solves
 
-| Metric / Pillar | Result | Engineering Highlights |
-| :--- | :---: | :--- |
-| **Scroll &amp; Motion Frame Rate** | **60 FPS Locked** | GSAP 3.13 `ScrollSmoother` + GPU-composited `clip-path` &amp; `transform` timelines |
-| **Build Tooling** | **Vite 6 + React 19** | Sub-second HMR and ultra-lean production bundle |
-| **Styling Engine** | **Tailwind CSS 4** | Zero-bloat utility tokens tuned to the Midnight Botanical Pine palette |
-| **Brand &amp; Visual Identity** | **100% Bespoke** | Custom vector `logo.svg` + `favicon.svg` + 9 architectural desert photographs |
-| **Responsive Choreography** | **Desktop &amp; Mobile** | Adaptive line-break arrays (`LG` / `SM`) so `clip-path` reveals stay razor-aligned |
+Boutique hospitality and architectural brands often rely on rigid booking templates that flatten the serenity, materiality, and sense of place behind their spaces. **SOLTERRA®** solves this by delivering **calm, gallery-grade storytelling** with **GPU-composited scroll choreography** and a cohesive **Midnight Botanical Pine** token system—creating emotional immersion while staying fast and responsive across desktop and mobile.
 
 ---
 
-## 🧠 System Architecture
+## Who It's For
 
-```mermaid
-flowchart TB
-    User["User Scroll &amp; Hover Input"] --> Smoother["GSAP 3.13 ScrollSmoother\n(Hardware-Accelerated Inertia)"]
+- **Boutique hotels, desert retreats, and architectural hospitality brands** seeking an editorial showcase that reflects the calm of their physical spaces.
+- **Design studios and real estate developers** presenting signature residences, villas, or sanctuaries with high visual polish.
+- **Frontend developers and motion engineers** studying **GSAP 3.13 `ScrollSmoother`**, **masked `SplitText` preloaders**, and **scroll-scrubbed `clip-path` typography** in **React 19**.
 
-    subgraph Core["React 19 + Vite 6 + Tailwind CSS 4"]
-        Pre["PreloaderII\nSplitText Chars + 6x Mask Reveal"]
-        Hero["Hero\nParallax Scale + Smoke Blend Video"]
-        Welcome["Welcome &amp; Choose\nDual-Layer Clip-Path Line Reveal + Pills"]
-        Gallery["Pinned Gallery\nDeep Moss -> Midnight Pine · 3 Full-Bleed Suites"]
-        Sticky["StickyCols &amp; Feedback\nEditorial Parallax + Guest Reviews"]
-        Nav["Floating Navbar + ReserveBtn\nSmoked Sage Pill &amp; Sunset Terracotta CTA"]
-    end
+---
 
-    Pre -. "Unlocks Viewport" .-> Hero
-    Smoother --> Hero
-    Smoother --> Welcome
-    Smoother --> Gallery
-    Smoother --> Sticky
+## Key Features
+
+- **Masked `SplitText` Character Preloader (`PreloaderII`):** Splits `SOLTERRA` into masked character slices with a staged progress bar before scaling a viewport mask `6×` to reveal the desert hero.
+- **Dual-Layer `clip-path` Scroll Typography:** Renders stacked Pine Mist (`#2D4239`) and Warm Limestone (`#F3EFE6`) lines so scrolling literally paints light across each sentence with zero layout thrash.
+- **Full-Bleed Pinned 3-Suite Gallery:** Orchestrates a 3-act architectural showcase (**Terra Suite® → Horizon Villa® → Mirage Pavilion®**) with synchronized background morphing (`#1C2E26 → #0B1310`) and a Sunset Terracotta (`#E07A5F`) progress bar.
+- **Adaptive Breakpoint Choreography:** Uses responsive line-break arrays (`LG` / `SM`) so `clip-path` line reveals stay precisely aligned across desktop and mobile screens.
+- **Midnight Botanical Pine Design System:** 8 curated architectural color tokens (`#0B1310`, `#14211C`, `#1C2E26`, `#F3EFE6`, `#9EB3A7`, `#2D4239`, `#E07A5F`, `#F2CC8F`) applied consistently across every section.
+- **Floating Navigation & Reserve CTA:** Persistent Smoked Sage navigation pill paired with a Sunset Terracotta reservation button for effortless access at any scroll depth.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **UI Library** | React 19 |
+| **Build Tool** | Vite 6 |
+| **Styling** | Tailwind CSS 4 (Midnight Botanical Pine design tokens) |
+| **Motion & Scroll** | GSAP 3.13 (`ScrollSmoother`, `ScrollTrigger`, `SplitText`) |
+| **Visual Assets** | Bespoke SVG wordmark/favicon & architectural desert photography |
+| **Hosting** | GitHub Pages (static deployment via `gh-pages`) |
+
+---
+
+## Live Demo
+
+Explore the live interactive experience here: **[https://annorisfdez.github.io/solterra/](https://annorisfdez.github.io/solterra/)**
+
+**What to try:**
+1. Watch the opening **`SplitText` preloader** zoom smoothly through the viewport mask to unveil the atmospheric desert hero.
+2. Scroll steadily through the **Welcome & Choose sections** to watch the dual-layer `clip-path` typography illuminate line by line.
+3. Continue into the **pinned 3-suite gallery** to experience **Terra Suite®**, **Horizon Villa®**, and **Mirage Pavilion®** transitioning across `#1C2E26 → #0B1310`.
+
+---
+
+## How to Install & Run Locally
+
+### Option 1 — Run the deployed static preview locally (quickest)
+
+```bash
+git clone --branch gh-pages https://github.com/annorisfdez/solterra.git
+cd solterra
+npx serve .
 ```
 
-> 📖 Read the full technical breakdown in **[`ARCHITECTURE.md`](./ARCHITECTURE.md)**.
+### Option 2 — Run the React 19 + Vite 6 development environment (when working with full source)
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (typically `http://localhost:5173`) to inspect and iterate on the experience. See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the full component and timeline breakdown.
 
 ---
 
-## 🎨 Explore the Public `solterra/` Visual Vault
+## Key Screenshots
 
-All architectural photography and bespoke SVG brand assets are **openly browsable inside [`./solterra/`](./solterra/)** — explore the folder freely to inspect the **SOLTERRA®** visual direction:
+### Hero & Architectural Patios
 
-### Hero &amp; Architectural Patios
-
-| Desert Hero (`solterra/cap1.png`) | Courtyard Stillness (`solterra/welcome-1.png`) | Desert Horizon (`solterra/welcome-2.png`) |
+| Desert Hero (`cap1.png`) | Courtyard Stillness (`welcome-1.png`) | Desert Horizon (`welcome-2.png`) |
 | :---: | :---: | :---: |
-| <img src="./solterra/cap1.png" alt="SOLTERRA Hero" width="280" /> | <img src="./solterra/welcome-1.png" alt="SOLTERRA Courtyard" width="280" /> | <img src="./solterra/welcome-2.png" alt="SOLTERRA Horizon" width="280" /> |
+| <img src="./solterra/cap1.png" alt="SOLTERRA Desert Hero" width="280" /> | <img src="./solterra/welcome-1.png" alt="SOLTERRA Courtyard Stillness" width="280" /> | <img src="./solterra/welcome-2.png" alt="SOLTERRA Desert Horizon" width="280" /> |
 
-### 3 Signature Sanctuaries
+### Three Signature Desert Sanctuaries
 
-| Sanctuary | Architectural Concept | Preview (`./solterra/`) |
-| :--- | :--- | :---: |
-| **Terra Suite®** | Raw earth warmth meets panoramic desert glass — an intimate sanctuary built for quiet restoration. | <img src="./solterra/background1.png" alt="Terra Suite" width="340" /> |
-| **Horizon Villa®** | Private cantilevered terrace and soaking deck framing uninterrupted golden-hour views across the valley. | <img src="./solterra/background2.png" alt="Horizon Villa" width="340" /> |
-| **Mirage Pavilion®** | Desert minimalism with expansive glass walls, skylight stargazing, and complete horizon seclusion. | <img src="./solterra/background3.png" alt="Mirage Pavilion" width="340" /> |
-
-### Editorial Details
-
-| Square Study I (`solterra/cap1-square.jpg`) | Square Study II (`solterra/cap2-square.jpg`) | Mobile Hero (`solterra/hero-mobile.png`) |
+| Terra Suite® (`background1.png`) | Horizon Villa® (`background2.png`) | Mirage Pavilion® (`background3.png`) |
 | :---: | :---: | :---: |
-| <img src="./solterra/cap1-square.jpg" alt="SOLTERRA Study I" width="260" /> | <img src="./solterra/cap2-square.jpg" alt="SOLTERRA Study II" width="260" /> | <img src="./solterra/hero-mobile.png" alt="SOLTERRA Mobile Hero" width="260" /> |
+| <img src="./solterra/background1.png" alt="Terra Suite" width="280" /> | <img src="./solterra/background2.png" alt="Horizon Villa" width="280" /> | <img src="./solterra/background3.png" alt="Mirage Pavilion" width="280" /> |
+
+### Editorial Studies & Mobile Composition
+
+| Architectural Study I (`cap1-square.jpg`) | Architectural Study II (`cap2-square.jpg`) | Mobile Hero (`hero-mobile.png`) |
+| :---: | :---: | :---: |
+| <img src="./solterra/cap1-square.jpg" alt="SOLTERRA Study I" width="260" /> | <img src="./solterra/cap2-square.jpg" alt="SOLTERRA Study II" width="260" /> | <img src="./solterra/hero-mobile.png" alt="SOLTERRA Mobile Hero" width="220" /> |
 
 ---
 
-## 🔒 Unlock `annoris/solterra-pro` (Full Downloadable Source Code)
+## What I Learned Building It
 
-This public repository (**[`annoris/solterra`](https://github.com/annorisfdez/solterra)**) shares the **architecture, live GIF preview, GSAP engine teasers, and the public [`solterra/`](./solterra/) visual vault**.
-
-The **complete, production-ready, downloadable source code** (React 19 + Vite 6 + Tailwind CSS 4 + GSAP 3.13 `ScrollSmoother` / `ScrollTrigger` / `SplitText` components and build pipeline) lives in the private repository **`annoris/solterra-pro`**.
-
-### 🏆 Contribute-to-Unlock Model (*Acceso Exclusivo para Contribuidores*)
-
-We reward builders who add value to the community. **Star this repo and complete any one of these paths to receive an official GitHub collaborator invite to `annoris/solterra-pro`:**
-
-1. **🛠️ Submit a Valuable Pull Request** to [`annoris/solterra`](https://github.com/annorisfdez/solterra) — GSAP/ScrollSmoother guides, architecture diagrams, performance tips, or translations.
-2. **🧠 Open a High-Signal Technical Issue** in [`annoris/solterra/issues`](https://github.com/annorisfdez/solterra/issues) — deep UX/motion audit, accessibility improvements, or creative architecture proposals.
-3. **🤝 Direct Collaboration / Sponsorship** — follow **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** with your GitHub handle.
-
-👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the step-by-step invite process.**
+- **Orchestrating mask-based preloaders:** Timing `SplitText` character reveals alongside a `6×` viewport mask zoom so the transition into `ScrollSmoother` feels calm and unhurried.
+- **Zero-jank scroll-scrubbed typography:** Using stacked DOM layers animated purely through `clip-path: inset(...)` to achieve crisp light-sweep reading effects without triggering layout recalculations.
+- **Synchronized pinned storytelling:** Coordinating canvas color transitions (`#1C2E26 → #0B1310`), suite image slides, and progress indicators inside a single pinned `ScrollTrigger` timeline.
+- **Responsive editorial line control:** Maintaining intentional line breaks across `LG` and `SM` viewports so scroll choreography remains balanced on narrow screens.
 
 ---
 
-## 📣 Share SOLTERRA®
+## Project Status & Future Improvements
 
-Love GSAP 3.13, editorial architecture, and 60 FPS interactive hospitality UI? Share **SOLTERRA®**:
+**Current status:** Live, responsive, and deployed on GitHub Pages with the full architectural visual vault under `./solterra/` and technical documentation in [`ARCHITECTURE.md`](./ARCHITECTURE.md).
 
-<div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20SOLTERRA%C2%AE%20%E2%80%94%20GSAP%203.13%20ScrollSmoother%20%2B%20SplitText%20Preloader%20%2B%20Dual-Layer%20Clip-Path%20Typography%20%2B%20Full-Bleed%20Pinned%20Gallery%20in%20React%2019%20%26%20Tailwind%204%20%F0%9F%8C%B5%E2%9C%A8&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsolterra&hashtags=GSAP,React19,TailwindCSS,WebDesign,CreativeCoding">
-    <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0B1310?style=for-the-badge&logo=x&logoColor=F3EFE6" alt="Share on X" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fsolterra">
-    <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0B1310?style=for-the-badge&logo=linkedin&logoColor=F2CC8F" alt="Share on LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/annorisfdez/solterra/stargazers">
-    <img src="https://img.shields.io/badge/Star%20Repo-annorisfdez%2Fsolterra-E07A5F?style=for-the-badge&logo=github&logoColor=0B1310" alt="Star annoris/solterra" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub><strong>SOLTERRA®</strong> · Closer to Earth—Closer to Stillness · California Desert Architectural Sanctuaries</sub>
-</div>
+**Planned improvements:**
+- Interactive **availability calendar and suite reservation drawer** with date-range pricing previews.
+- Subtle **ambient soundscape toggle** tuned for desert dusk and dawn moods.
+- Expanded **individual sanctuary detail pages** featuring floor plans and material palettes.
+- Enhanced **`prefers-reduced-motion` support** for calm non-scrubbed reading modes.
